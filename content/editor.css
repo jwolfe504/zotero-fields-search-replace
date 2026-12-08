@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light dark;
+  font: 14px system-ui, sans-serif;
+  --border: #c8d0d8;
+  --panel: #f5f7f9;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --border: #505962; --panel: #292e34; }
+}
+body { margin: 0; background: Canvas; color: CanvasText; }
+main { padding: 22px 26px; max-width: 1250px; margin: auto; }
+h1 { font-size: 24px; margin: 0 0 18px; }
+h2 { font-size: 16px; margin: 0; }
+.help {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  line-height: 1.5;
+}
+.help summary { cursor: pointer; font-weight: 600; }
+.help h2 { margin-top: 12px; }
+.help p, .help ul, .help dl { margin: 6px 0; }
+.help dt { font-weight: 600; }
+.help dd { margin: 0 0 6px 16px; }
+section { margin-top: 14px; padding: 14px; border: 1px solid var(--border); border-radius: 8px; }
+.settings, .section-head, .row, label { display: flex; gap: 8px; align-items: center; }
+.settings { gap: 22px; flex-wrap: wrap; }
+.section-head { justify-content: space-between; margin-bottom: 10px; }
+.row { margin: 8px 0; flex-wrap: wrap; }
+.row select, .row input { min-width: 0; }
+.row select:first-child { flex: 1 1 160px; max-width: 280px; }
+.row input { flex: 1 1 125px; }
+button, input, select { font: inherit; }
+button, input:not([type=checkbox]), select {
+  padding: 5px 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+button { background: var(--panel); color: CanvasText; }
+button:enabled { cursor: pointer; }
+button:disabled { opacity: .5; }
+.row button { min-width: 30px; }
+#apply:enabled { background: #2459aa; color: white; }
+#status { margin: 8px 0; }
+.results { max-height: 330px; overflow: auto; }
+table { border-collapse: collapse; width: 100%; table-layout: fixed; }
+th, td { text-align: start; padding: 6px; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+th { position: sticky; top: 0; background: var(--panel); }
+td { vertical-align: top; white-space: pre-wrap; }

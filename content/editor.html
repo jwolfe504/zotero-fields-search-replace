@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Field Search &amp; Replace</title>
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<main>
+  <h1>Field Search &amp; Replace</h1>
+  <form id="editor">
+    <div class="settings">
+      <label>Library <select id="library" required></select></label>
+      <label class="check"><input id="case" type="checkbox"> Match case</label>
+    </div>
+    <section aria-labelledby="search-heading">
+      <div class="section-head">
+        <h2 id="search-heading">Search conditions</h2>
+        <label>Match <select id="join"><option value="every">All conditions</option>
+          <option value="some">Any condition</option></select></label>
+      </div>
+      <div id="rules"></div>
+      <button id="search" type="button">Search</button>
+    </section>
+    <section aria-labelledby="replacement-heading">
+      <div class="section-head"><h2 id="replacement-heading">Replace in matched items</h2></div>
+      <div id="replacements"></div>
+      <button id="preview" type="submit">Preview changes</button>
+    </section>
+  </form>
+  <section aria-labelledby="results-heading">
+    <div class="section-head">
+      <h2 id="results-heading">Results</h2>
+      <button id="apply" type="button" disabled>Apply changes</button>
+    </div>
+    <p id="status" role="status">Choose a search condition, then select Search or Preview changes.</p>
+    <div id="results" class="results" hidden></div>
+  </section>
+  <details class="help">
+    <summary>Help</summary>
+    <h2>Find items</h2>
+    <p>Choose a library and a field such as Title, Loc. in archive, or Language. Use <strong>+</strong> to add a condition and <strong>−</strong> to remove one. <strong>All conditions</strong> requires every row to match. <strong>Any condition</strong> requires at least one match. Select <strong>Search</strong> to see matching items.</p>
+    <dl>
+      <dt>is / is not</dt>
+      <dd>Compare the entire field with the search text.</dd>
+      <dt>contains / does not contain</dt>
+      <dd>Check whether the search text appears anywhere in the field.</dd>
+      <dt>is empty / is not empty</dt>
+      <dd>Check whether the field has a value. A field containing only spaces counts as empty.</dd>
+    </dl>
+    <p>Search and replacement ignore case by default. Enable <strong>Match case</strong> to distinguish uppercase and lowercase letters. A field must exist on an item’s type for its condition to match.</p>
+    <h2>Choose what to replace</h2>
+    <ul>
+      <li><strong>Replace text</strong> changes every occurrence of the text you enter in the chosen field. Leave the new text blank to remove those occurrences.</li>
+      <li><strong>Set entire field</strong> overwrites the field or fills it if it’s empty. Leave the new text blank to clear the field.</li>
+    </ul>
+    <p>Use <strong>+</strong> to add a replacement for another field. Replacement fields can differ from search fields. For example, search for <strong>Loc. in archive contains Box 12</strong> and <strong>Language is empty</strong> using <strong>All conditions</strong>, then set the entire Language field to <kbd>en</kbd>.</p>
+    <h2>Review and save</h2>
+    <p>Select <strong>Preview changes</strong> to compare the before and after values. The table shows the first 200 changes, and the status line gives the full count. <strong>Apply changes</strong> asks you to confirm the full batch. If an item changes after the preview, preview again before applying.</p>
+  </details>
+</main>
+</body>
+</html>
