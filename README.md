@@ -2,6 +2,7 @@
 
 I created this plugin with help from ChatGPT to address a limitation I’d run into for years in Zotero. I needed a way to find and replace text in bulk across my library, which now contains more than 14,000 entries. The plugin has worked well for me, but use it at your own risk.
 
+
 Install `zotero-fields-search-replace.xpi` from **Tools → Plugins → gear menu → Install Plugin From File**, then open **Tools → Field Search & Replace…**.
 
 Expand **Help** at the bottom of the plugin window for operator definitions, replacement examples, and instructions for previewing and applying changes.
