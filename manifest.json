@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Field Search & Replace",
+  "version": "1.0.2",
+  "description": "Find Zotero items by field and preview bulk metadata replacements.",
+  "applications": {
+    "zotero": {
+      "id": "field-search-replace@local.plugin",
+      "update_url": "https://field-search-replace.invalid/updates.json",
+      "strict_min_version": "7.0",
+      "strict_max_version": "11.*"
+    }
+  }
+}
