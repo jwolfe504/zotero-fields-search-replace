@@ -6,6 +6,7 @@
 - `bootstrap.js` registers the window and Tools menu entry, builds the search and replacement rows, and reads and writes metadata through Zotero.
 - `content/editor.html` defines the dialog and the Help section below Results.
 - `content/editor.css` styles the dialog in light and dark mode.
+- `icons/field-search-replace.svg` is the editable icon source. The 32, 48, and 96 px PNGs are declared in the manifest.
 
 ## Search and save flow
 
@@ -17,7 +18,7 @@ The source uses plain JavaScript, HTML, and CSS. Run the following from the dire
 
 ```sh
 node --check bootstrap.js
-zip -FS zotero-fields-search-replace.xpi manifest.json bootstrap.js content/editor.html content/editor.css DEVELOPERS.md
+zip -FS zotero-fields-search-replace.xpi manifest.json bootstrap.js content/editor.html content/editor.css DEVELOPERS.md icons/icon-32.png icons/icon-48.png icons/icon-96.png
 unzip -t zotero-fields-search-replace.xpi
 ```
 

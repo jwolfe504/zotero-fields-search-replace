@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Field Search & Replace",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Find Zotero items by field and preview bulk metadata replacements.",
   "applications": {
     "zotero": {
@@ -10,5 +10,10 @@
       "strict_min_version": "7.0",
       "strict_max_version": "11.*"
     }
+  },
+  "icons": {
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
   }
 }
